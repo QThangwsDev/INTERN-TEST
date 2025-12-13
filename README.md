@@ -11,5 +11,6 @@ npm install
 
 # 3. Chạy development server
 npm run dev
-# Mở browser với địa chỉ : http://localhost:5183/
+# Mở browser với địa chỉ : http://localhost:5183
+
 

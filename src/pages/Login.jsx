@@ -85,27 +85,25 @@ export default function Login() {
               style={{ borderRadius: "8px" }}
             />
           </Form.Item>
+            <Form.Item shouldUpdate>
+              {() => (
+                <Button
+                  type="primary"
+                  htmlType="submit"
+                  block
+                  size="large"
+                  loading={loading}
+                  disabled={
+                    !form.isFieldsTouched(true) ||
+                    form.getFieldsError().some(({ errors }) => errors.length)
+                  }
+                >
+                  Login
+                </Button>
+              )}
+            </Form.Item>
 
-          <Form.Item>
-            <Button
-              type="primary"
-              htmlType="submit"
-              block
-              size="large"
-              loading={loading}
-              style={{
-                backgroundColor: "#00a651",
-                borderColor: "#00a651",
-                borderRadius: "8px",
-                fontWeight: "bold",
-                height: "48px",
-              }}
-              onMouseEnter={(e) => (e.currentTarget.style.backgroundColor = "#008c45")}
-              onMouseLeave={(e) => (e.currentTarget.style.backgroundColor = "#00a651")}
-            >
-              Login
-            </Button>
-          </Form.Item>
+
         </Form>
 
         <div style={{ marginTop: 32, fontSize: 13, color: "#666", textAlign: "center" }}>

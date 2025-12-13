@@ -4,9 +4,8 @@ import { AuthProvider } from "./context/AuthContext";
 
 import Login from "./pages/Login";
 import CourseList from "./pages/CourseList";
-import AddCourse from "./pages/AddCourse";     // ← Thêm mới
-import EditCourse from "./pages/EditCourse";   // ← Thêm mới
-
+import AddCourse from "./pages/AddCourse";     
+import EditCourse from "./pages/EditCourse";   
 const App = () => {
   return (
     <AuthProvider>
