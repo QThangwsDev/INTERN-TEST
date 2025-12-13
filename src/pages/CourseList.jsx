@@ -23,7 +23,7 @@ const CourseList = () => {
 
   const [page, setPage] = useState(1);
   const [total, setTotal] = useState(0);
-  const limit = 5;
+  const limit = 10;
 
   const categories = ["all", "4SKILLS", "TOEIC", "IELTS", "VSTEP", "Listening, Reading"];
   const levels = ["all", "Total Comprehension", "ME", "EF", "FI"];

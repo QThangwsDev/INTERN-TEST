@@ -14,11 +14,9 @@ export const AuthProvider = ({ children }) => {
   const login = async ({ email, password }) => {
     setLoading(true);
     try {
-      // Lấy danh sách users từ API thật
       const usersRes = await axios.get("https://dummyjson.com/users");
       const users = usersRes.data.users;
 
-      // So sánh email chính xác (không phân biệt hoa thường, bỏ khoảng trắng thừa)
       const foundUser = users.find(
         (u) => u.email.toLowerCase().trim() === email.toLowerCase().trim()
       );
@@ -27,7 +25,6 @@ export const AuthProvider = ({ children }) => {
         return { success: false, message: "Email không tồn tại" };
       }
 
-      // Đăng nhập bằng username tìm được
       const loginRes = await axios.post("https://dummyjson.com/auth/login", {
         username: foundUser.username,
         password: password,
@@ -35,7 +32,6 @@ export const AuthProvider = ({ children }) => {
 
       const userData = loginRes.data;
 
-      // Lưu thông tin
       setUser(userData);
       localStorage.setItem("user", JSON.stringify(userData));
       localStorage.setItem("token", userData.token);

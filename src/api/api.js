@@ -4,7 +4,7 @@ const BASE_URL = "https://6938e7e24618a71d77d19513.mockapi.io/api/v1/course";
 
 export const fetchCourses = async ({
   page = 1,
-  limit = 5,
+  limit = 10,
   search = "",
   category = "",
   level = "",
