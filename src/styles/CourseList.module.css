@@ -1,0 +1,41 @@
+.page {
+  min-height: 100vh;
+  padding: 24px;
+  background: linear-gradient(
+    135deg,
+    #e8f5e8 0%,
+    #d0f0d0 30%,
+    #b0e0e6 70%,
+    #e6f7ff 100%
+  );
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: 24px;
+}
+
+.logo {
+  height: 60px;
+  cursor: pointer;
+  object-fit: contain;
+}
+
+.title {
+  margin-left: 16px;
+  color: #003366;
+}
+
+.filters {
+  margin-bottom: 24px;
+}
+
+.table {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  overflow: hidden;
+}

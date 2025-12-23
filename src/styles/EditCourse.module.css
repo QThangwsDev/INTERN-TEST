@@ -1,0 +1,21 @@
+.container {
+  min-height: 100vh;
+  padding: 24px;
+  background: linear-gradient(
+    135deg,
+    #e8f5e8 0%,
+    #d0f0d0 30%,
+    #b0e0e6 70%,
+    #e6f7ff 100%
+  );
+}
+
+.wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
